@@ -16,7 +16,7 @@ Screenshots later
 ### Executing Program
 * Do ```npm run dev```
 * Open the link it shows in the terminal
-* Or Just Open ```Link added later```
+* Or Just Open ```https://quiz-game-nine-khaki.vercel.app```
 ### Build
 * Do ```npm run build``` to make the production files
 ### How to Play
