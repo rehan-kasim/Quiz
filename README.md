@@ -1,16 +1,31 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# Quiz
+A Quiz App using Trivia API
+## Description
+A Quiz App to test Your Brain So that You Dont Become Dumb
+### ScreenShots
+Screenshots later
+## Getting Started
+### Dependencies
+* A modern Browser
+* Node.js and npm
+* VS Code optional
+### Installing
+* Download the Github Repo As Zip
+* Or do ```git clone https://github.com/rehan-kasim/quiz```
+* Then go into the folder and do ```npm install```
+### Executing Program
+* Do ```npm run dev```
+* Open the link it shows in the terminal
+* Or Just Open ```Link added later```
+### Build
+* Do ```npm run build``` to make the production files
+### How to Play
+* Later
+### Help
+* If you ran Into Any problem Just open a issue
+* Or ask Chatgpt, i would do the same
+## Credits
+* Design is by Claude Sonnet 5.5
+* Trivia For Questions
+## License
+This project is licensed under the MIT License - see the LICENSE file for details
