@@ -27,9 +27,7 @@ function App() {
         startQuiz={startQuiz}>
       </Landing>}
       {page === 'Loading' && <Loading></Loading>}
-      {page === 'Questions' && <Questions
-        questions={questions}>
-      </Questions>}
+      {page === 'Questions' && <Questions></Questions>}
     </main>
   )
 }

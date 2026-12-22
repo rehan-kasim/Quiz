@@ -1,6 +1,6 @@
 function Questions() {
   return (
-    <div>
+    <div className="flex flex-1 flex-col">
 
       <div className="fixed inset-x-0 top-0 h-2">
         <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: '10%'}}></div>

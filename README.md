@@ -3,7 +3,7 @@ A Quiz App using Trivia API
 ## Description
 A Quiz App to test Your Brain So that You Dont Become Dumb
 ### ScreenShots
-Screenshots later
+![Hello](https://user-cdn.hackclub-assets.com/01a29da0-54f2-730a-b849-030d5fbbb972/5dff166e-3557-439f-8b08-576f16b38a19.png)
 ## Getting Started
 ### Dependencies
 * A modern Browser
