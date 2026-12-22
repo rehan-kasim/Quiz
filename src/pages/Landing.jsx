@@ -10,50 +10,50 @@ function Landing() {
           <legend className="mb-3 text-base font-semibold">Topics</legend>
           
           <div className="flex flex-wrap gap-2">
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Anything
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               General Knowledge
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Science
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Computers
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               MatheMatics
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               GeoGraphy
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               History
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Sports
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Film
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Music
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Video Games
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Animals
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
               Mythology
             </button>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend>Dificulty</legend>
+          <legend className="">Dificulty</legend>
 
           <div>
             <button>Any</button>
