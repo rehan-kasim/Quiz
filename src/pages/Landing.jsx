@@ -1,7 +1,7 @@
 function Landing() {
   return (
     <div>
-      <p className="display text-[22vw] sm:text-[8.5rem] font-bold">
+      <p className="display text-[8.5rem] font-bold">
         Pick a topic
       </p>
       
