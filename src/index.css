@@ -8,3 +8,10 @@ body {
     background-color: #FFD23F;
     color: #000;
 }
+
+.display {
+    font-stretch: 75%;
+    letter-spacing: -0.035em;
+    line-height: 0.92;
+    font-weight: 800;
+}

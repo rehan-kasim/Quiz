@@ -1,15 +1,15 @@
 function Landing() {
   return (
     <main>
-      <p>
+      <p className="display text-[22vw] sm:text-[8.5rem] font-bold">
         Pick a topic
       </p>
       
-      <div>
+      <div className="mt-12 space-y-9">
         <fieldset>
-          <legend>Topics</legend>
+          <legend className="mb-3 text-base font-semibold">Topics</legend>
           
-          <div>
+          <div className="flex flex-wrap gap-2">
             <button>Anything</button>
             <button>General Knowledge</button>
             <button>Science</button>
