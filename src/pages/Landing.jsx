@@ -25,7 +25,31 @@ function Landing() {
             <button>Mythology</button>
           </div>
         </fieldset>
+
+        <fieldset>
+          <legend>Dificulty</legend>
+
+          <div>
+            <button>Any</button>
+            <button>Easy</button>
+            <button>Medium</button>
+            <button>Hard</button>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Number of Questions</legend>
+          
+          <div>
+            <button>5</button>
+            <button>10</button>
+            <button>15</button>
+            <button>20</button>
+          </div>
+        </fieldset>
       </div>
+
+      <button>Start</button>
     </main>
   )
 }
