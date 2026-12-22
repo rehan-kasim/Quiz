@@ -10,12 +10,18 @@ function App() {
   const [category, setCategory] = useState('');
   const [dificulty, setDificulty] = useState('');
   const [count, setCount] = useState(10);
-  const [questions, setQuestion] = useState([]);
-  cons
+  const [questions, setQuestions] = useState([]);
+
+  async function startQuiz() {
+    setPage = 'Loading';
+    setQuestions = await getQuestions(category, dificulty, count);
+    setPage = 'Questions';
+  }
   
   return (
     <main className="mx-auto flex min-h-screen max-w-3xl flex-col px-5 pb-12 pt-10 sm:px-8 sm:pt-16">
-      <Landing></Landing>
+      {page === 'Landing' && <Landing page={page} setPage={setPage} category={category} setCategory={setCategory} dificulty={dificulty} setDificulty={setDificulty} count={count} setCount={setCount} questions={questions} setQuestions={setQuestions}></Landing>}
+      {page === 'Loading' && <Loading></Loading>}
     </main>
   )
 }

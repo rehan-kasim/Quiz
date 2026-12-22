@@ -1,4 +1,4 @@
-function Landing() {
+function Landing({ category, setCategory, dificulty, setDificulty, count, setCount }) {
   return (
     <div>
       <p className="display text-[8.5rem] font-bold">
@@ -10,7 +10,11 @@ function Landing() {
           <legend className="mb-3 text-base font-semibold">Topics</legend>
           
           <div className="flex flex-wrap gap-2">
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button
+              className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer"
+              onClick={() => {
+                setCategory('')
+              }}>
               Anything
             </button>
             <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
@@ -91,7 +95,11 @@ function Landing() {
         </fieldset>
       </div>
 
-      <button className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-[#FFD23F] bg-black">
+      <button
+        className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-[#FFD23F] bg-black"
+        onClick={
+          () => {}
+        }>
         Start
       </button>
     </div>
