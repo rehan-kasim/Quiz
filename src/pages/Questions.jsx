@@ -7,12 +7,12 @@ function Questions() {
       </div>
 
       <header className="mb-10 flex items-baseline justify-between gap-4 text-base font-medium sm:md-14">
-        <button>Quit</button>
+        <button className="underline underline-offset-4 hover:no-underline cursor-pointer">Quit</button>
 
-        <p>
+        <p className="text-right">
           <span>Question 1 of 10</span>
           <br />
-          <span>1 Correct</span>
+          <span className="opacity-70">1 Correct</span>
         </p>
       </header>
 
