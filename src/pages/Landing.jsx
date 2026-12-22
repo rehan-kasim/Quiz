@@ -1,6 +1,6 @@
 function Landing() {
   return (
-    <main>
+    <div>
       <p className="display text-[22vw] sm:text-[8.5rem] font-bold">
         Pick a topic
       </p>
@@ -91,8 +91,10 @@ function Landing() {
         </fieldset>
       </div>
 
-      <button>Start</button>
-    </main>
+      <button className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-[#FFD23F] bg-black">
+        Start
+      </button>
+    </div>
   )
 }
 
