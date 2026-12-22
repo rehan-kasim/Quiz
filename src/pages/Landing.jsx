@@ -1,7 +1,7 @@
 function Landing({ category, setCategory, dificulty, setDificulty, count, setCount, startQuiz }) {
 
   const chipBase = 'border-2 border-current px-4 py-2 text-lg font-semibold transition-colors cursor-pointer'
-  const chipOn = chipBase + ' bg-black text-[#FFD23F]'
+  const chipOn = chipBase + ' bg-(--fg) text-(--bg)'
   const chipOff = chipBase + ' hover:underline hover:underline-offset-4'
   
   return (
@@ -161,7 +161,7 @@ function Landing({ category, setCategory, dificulty, setDificulty, count, setCou
       </div>
 
       <button
-        className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-[#FFD23F] bg-black"
+        className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-(--bg) bg-(--fg)"
         onClick={
           () => {startQuiz()}
         }>

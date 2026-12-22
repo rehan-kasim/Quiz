@@ -1,12 +1,17 @@
 @import "tailwindcss";
 
+:root {
+  --bg: #FFD23F;
+  --fg: #000;
+}
+
 @theme {
     --font-sans: "Bricolage Grotesque";
 }
 
 body {
-    background-color: #FFD23F;
-    color: #000;
+    background-color: var(--bg);
+    color: var(--fg);
 }
 
 .display {
