@@ -16,33 +16,33 @@ function Questions() {
         </p>
       </header>
 
-      <h2>
+      <h2 className="tracking-tight max-w-[22vw] text-4xl font-extrabold leading-[1.05] sm:max-w-[26ch] sm:text-6xl">
         Which Planet is Know As The Red Planet ?
       </h2>
 
-      <div>
-        <button>
-          <span>A</span>
-          <span>Venus</span>
-          <span></span>
+      <div className="mt-10 sm:mt-14">
+        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
+          <span className="w-6 shrink font-bold">A</span>
+          <span className="flex-1">Venus</span>
+          <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
-        <button>
-          <span>B</span>
-          <span>Jupiter</span>
-          <span></span>
+        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
+          <span className="w-6 shrink font-bold">B</span>
+          <span className="flex-1">Mars</span>
+          <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
-        <button>
-          <span>C</span>
-          <span>Eart</span>
-          <span></span>
+        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
+          <span className="w-6 shrink font-bold">C</span>
+          <span className="flex-1">Earth</span>
+          <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
-        <button>
-          <span>D</span>
-          <span>Mars</span>
-          <span></span>
+        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
+          <span className="w-6 shrink font-bold">D</span>
+          <span className="flex-1">Jupiter</span>
+          <span className="shrink-0 text-sm font-semibold"></span>
         </button>
       </div>
 
