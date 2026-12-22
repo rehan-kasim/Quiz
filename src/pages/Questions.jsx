@@ -7,6 +7,24 @@ function Questions({ questions }) {
   const [picked, setPicked] = useState(null);
   const [correctAnswers, setAnswers] = useState(0);
 
+  const isLast = questionNumber === question.length - 1;
+
+  function optionClass(position) {
+      let classes = "flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer disabled:cursor-default enabled:hover:bg-(--fg) enabled:hover:text-(--bg) sm:text-2xl";
+
+      if (position === 3) {
+        classes = classes + " border-b-2";
+      }
+  
+      if (picked !== null) {
+        if (position === current.answer) {
+          classes = classes + " bg-(--fg) text-(--bg)";
+        } else if (position !== picked) {
+          classes = classes + " opacity-50";
+        }
+      }
+      return classes;
+    }
   
   return (
     <div className="flex flex-1 flex-col">
