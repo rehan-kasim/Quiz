@@ -3,6 +3,7 @@ import Landing from './pages/Landing.jsx';
 import Loading from './pages/Loading.jsx';
 import { getQuestions } from './api/api.js';
 import { useState } from 'react';
+import Questions from './pages/Questions.jsx';
 
 function App() {
 
@@ -13,15 +14,23 @@ function App() {
   const [questions, setQuestions] = useState([]);
 
   async function startQuiz() {
-    setPage = 'Loading';
-    setQuestions = await getQuestions(category, dificulty, count);
-    setPage = 'Questions';
+    setPage('Loading');
+    setQuestions(await getQuestions(category, dificulty, count));
+    setPage('Questions');
   }
   
   return (
     <main className="mx-auto flex min-h-screen max-w-3xl flex-col px-5 pb-12 pt-10 sm:px-8 sm:pt-16">
-      {page === 'Landing' && <Landing page={page} setPage={setPage} category={category} setCategory={setCategory} dificulty={dificulty} setDificulty={setDificulty} count={count} setCount={setCount} questions={questions} setQuestions={setQuestions}></Landing>}
+      {page === 'Landing' && <Landing
+        category={category} setCategory={setCategory}
+        dificulty={dificulty} setDificulty={setDificulty}
+        count={count} setCount={setCount}
+        startQuiz={startQuiz}>
+      </Landing>}
       {page === 'Loading' && <Loading></Loading>}
+      {page === 'Questions' && <Questions
+        questions={questions}>
+      </Questions>}
     </main>
   )
 }

@@ -1,4 +1,4 @@
-function Landing({ category, setCategory, dificulty, setDificulty, count, setCount }) {
+function Landing({ category, setCategory, dificulty, setDificulty, count, setCount, startQuiz }) {
   return (
     <div>
       <p className="display text-[8.5rem] font-bold">
@@ -98,7 +98,7 @@ function Landing({ category, setCategory, dificulty, setDificulty, count, setCou
       <button
         className="tracking-tight mt-10 w-full px-6 py-5 font-bold hover:underline hover:underline-offset-8 sm:text-4xl text-left cursor-pointer transition active:translate-y-px text-[#FFD23F] bg-black"
         onClick={
-          () => {}
+          () => {startQuiz()}
         }>
         Start
       </button>

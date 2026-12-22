@@ -1,9 +1,5 @@
 function Questions({ questions }) {
-  return (
-    <div>
-      <p>{questions}</p>
-    </div>
-  )
+  console.log(questions)
 }
 
 export default Questions;
