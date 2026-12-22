@@ -11,6 +11,16 @@ function App() {
   const [dificulty, setDificulty] = useState('');
   const [count, setCount] = useState(10);
   const [questions, setQuestions] = useState([]);
+  const [score, setScore] = useState(0)
+
+  function finishQuiz() {
+    setScore(finalScore);
+    setPage('Results');
+  }
+
+  function quitQuiz() {
+    setPage('Landing');
+  }
 
   async function startQuiz() {
     setPage('Loading');
@@ -27,7 +37,12 @@ function App() {
         startQuiz={startQuiz}>
       </Landing>}
       {page === 'Loading' && <Loading></Loading>}
-      {page === 'Questions' && <Questions questions={questions}></Questions>}
+      {page === 'Questions' && <Questions
+        questions={questions}
+        quitQuiz={quitQuiz}
+        finishQuiz={finishQuiz}
+      ></Questions>}
+      {page === 'Results' && (<p>Something</p>)}
     </main>
   )
 }
