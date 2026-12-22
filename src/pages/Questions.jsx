@@ -46,12 +46,12 @@ function Questions() {
         </button>
       </div>
 
-      <div>
-        <p>Correct</p>
-        <button>Next Question</button>
+      <div className="mt-8 hidden flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p className="tracking-tight text-3xl font-bold">Correct</p>
+        <button className="bg-(--fg) px-8 py-4 text-xl font-bold text-(--bg) transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8">Next Question</button>
       </div>
 
-      <p>From Science, Dificulty Easy</p>
+      <p className="mt-auto pt-12 text-sm opacity-70">From Science, Dificulty Easy</p>
     </div>
   )
 }
