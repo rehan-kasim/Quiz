@@ -6,7 +6,7 @@ function Questions() {
         <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: '10%'}}></div>
       </div>
 
-      <header>
+      <header className="mb-10 flex items-baseline justify-between gap-4 text-base font-medium sm:md-14">
         <button>Quit</button>
 
         <p>
