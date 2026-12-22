@@ -1,4 +1,3 @@
-import './index.css'
 import Landing from './pages/Landing.jsx';
 import Loading from './pages/Loading.jsx';
 import { getQuestions } from './api/api.js';

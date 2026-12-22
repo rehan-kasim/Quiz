@@ -1,5 +1,59 @@
-function Questions({ questions }) {
-  console.log(questions)
+function Questions() {
+  return (
+    <div>
+
+      <div className="fixed inset-x-0 top-0 h-2">
+        <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: '10%'}}></div>
+      </div>
+
+      <header>
+        <button>Quit</button>
+
+        <p>
+          <span>Question 1 of 10</span>
+          <br />
+          <span>1 Correct</span>
+        </p>
+      </header>
+
+      <h2>
+        Which Planet is Know As The Red Planet ?
+      </h2>
+
+      <div>
+        <button>
+          <span>A</span>
+          <span>Venus</span>
+          <span></span>
+        </button>
+
+        <button>
+          <span>B</span>
+          <span>Jupiter</span>
+          <span></span>
+        </button>
+
+        <button>
+          <span>C</span>
+          <span>Eart</span>
+          <span></span>
+        </button>
+
+        <button>
+          <span>D</span>
+          <span>Mars</span>
+          <span></span>
+        </button>
+      </div>
+
+      <div>
+        <p>Correct</p>
+        <button>Next Question</button>
+      </div>
+
+      <p>From Science, Dificulty Easy</p>
+    </div>
+  )
 }
 
 export default Questions;
