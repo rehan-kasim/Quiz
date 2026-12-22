@@ -53,13 +53,21 @@ function Landing() {
         </fieldset>
 
         <fieldset>
-          <legend className="">Dificulty</legend>
+          <legend className="mb-3 text-base font-semibold">Dificulty</legend>
 
-          <div>
-            <button>Any</button>
-            <button>Easy</button>
-            <button>Medium</button>
-            <button>Hard</button>
+          <div className="flex flex-wrap gap-2">
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition colors hover:underline hover:underline-offset-4 cursor-pointer">
+              Any
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg font-semibold cursor-pointer transition colors hover:underline hover:underline-offset-4">
+              Easy
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg cursor-pointer font-semibold transition colors hover:underline hover:underline-offset-4">
+              Medium
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg cursor-pointer font-semibold transition colors hover:underline hover:underline-offset-4">
+              Hard
+            </button>
           </div>
         </fieldset>
 
