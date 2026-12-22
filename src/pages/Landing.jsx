@@ -1,4 +1,9 @@
 function Landing({ category, setCategory, dificulty, setDificulty, count, setCount, startQuiz }) {
+
+  const chipBase = 'border-2 border-current px-4 py-2 text-lg font-semibold transition-colors cursor-pointer'
+  const chipOn = chipBase + ' bg-black text-[#FFD23F]'
+  const chipOff = chipBase + ' hover:underline hover:underline-offset-4'
+  
   return (
     <div>
       <p className="display text-[8.5rem] font-bold">
@@ -11,65 +16,113 @@ function Landing({ category, setCategory, dificulty, setDificulty, count, setCou
           
           <div className="flex flex-wrap gap-2">
             <button
-              className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer"
+              className={category === '' ? chipOn : chipOff}
               onClick={() => {
                 setCategory('')
               }}>
               Anything
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '9' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('9')
+              }}>
               General Knowledge
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '17' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('17')
+              }}>
               Science
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '18' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('18')
+              }}>
               Computers
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '19' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('19')
+              }}>
               MatheMatics
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '22' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('22')
+              }}>
               GeoGraphy
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '23' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('23')
+              }}>
               History
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '21' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('21')
+              }}>
               Sports
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '11' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('11')
+              }}>
               Film
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '12' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('12')
+              }}>
               Music
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '15' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('15')
+              }}>
               Video Games
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '27' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('27')
+              }}>
               Animals
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition-colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={category === '20' ? chipOn : chipOff}
+              onClick={() => {
+                setCategory('20')
+              }}>
               Mythology
             </button>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend className="mb-3 text-base font-semibold">Dificulty</legend>
+          <legend className="mb-3 text-base font-semibold">Difficulty</legend>
 
           <div className="flex flex-wrap gap-2">
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold transition colors hover:underline hover:underline-offset-4 cursor-pointer">
+            <button className={dificulty === '' ? chipOn : chipOff}
+              onClick={() => {
+                setDificulty('')
+              }}>
               Any
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg font-semibold cursor-pointer transition colors hover:underline hover:underline-offset-4">
+            <button className={dificulty === 'easy' ? chipOn : chipOff}
+              onClick={() => {
+                setDificulty('easy')
+              }}>
               Easy
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg cursor-pointer font-semibold transition colors hover:underline hover:underline-offset-4">
+            <button className={dificulty === 'medium' ? chipOn : chipOff}
+              onClick={() => {
+                setDificulty('medium')
+              }}>
               Medium
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg cursor-pointer font-semibold transition colors hover:underline hover:underline-offset-4">
+            <button className={dificulty === 'hard' ? chipOn : chipOff}
+              onClick={() => {
+                setDificulty('hard')
+              }}>
               Hard
             </button>
           </div>
@@ -79,16 +132,28 @@ function Landing({ category, setCategory, dificulty, setDificulty, count, setCou
           <legend className="mb-3 text-base font-semibold">Number of Questions</legend>
           
           <div className="flex flex-wrap gap-2">
-            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+            <button className={count === 5 ? chipOn : chipOff}
+              onClick={() => {
+                setCount(5)
+              }}>
               5
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+            <button className={count === 10 ? chipOn : chipOff}
+              onClick={() => {
+                setCount(10)
+              }}>
               10
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+            <button className={count === 15 ? chipOn : chipOff}
+              onClick={() => {
+                setCount(15)
+              }}>
               15
             </button>
-            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+            <button className={count === 20 ? chipOn : chipOff}
+              onClick={() => {
+                setCount(20)
+              }}>
               20
             </button>
           </div>
