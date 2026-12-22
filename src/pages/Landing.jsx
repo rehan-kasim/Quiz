@@ -72,13 +72,21 @@ function Landing() {
         </fieldset>
 
         <fieldset>
-          <legend>Number of Questions</legend>
+          <legend className="mb-3 text-base font-semibold">Number of Questions</legend>
           
-          <div>
-            <button>5</button>
-            <button>10</button>
-            <button>15</button>
-            <button>20</button>
+          <div className="flex flex-wrap gap-2">
+            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+              5
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+              10
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+              15
+            </button>
+            <button className="border-2 border-current px-4 py-2 text-lg transition-colors font-semibold cursor-pointer hover:underline hover:underline-offset-4">
+              20
+            </button>
           </div>
         </fieldset>
       </div>
