@@ -1,4 +1,13 @@
-function Questions() {
+import { useState } from "react";
+
+function Questions({ questions }) {
+
+  console.log(questions);
+  const [questionNumber, setNumber] = useState(0);
+  const [picked, setPicked] = useState(null);
+  const [correctAnswers, setAnswers] = useState(0);
+
+  
   return (
     <div className="flex flex-1 flex-col">
 
@@ -10,38 +19,38 @@ function Questions() {
         <button className="underline underline-offset-4 hover:no-underline cursor-pointer">Quit</button>
 
         <p className="text-right">
-          <span>Question 1 of 10</span>
+          <span>Question {questionNumber + 1} of 10</span>
           <br />
-          <span className="opacity-70">1 Correct</span>
+          <span className="opacity-70">{correctAnswers} Correct</span>
         </p>
       </header>
 
       <h2 className="tracking-tight max-w-[22vw] text-4xl font-extrabold leading-[1.05] sm:max-w-[26ch] sm:text-6xl">
-        Which Planet is Know As The Red Planet ?
+        {questions[questionNumber].question}
       </h2>
 
       <div className="mt-10 sm:mt-14">
         <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
           <span className="w-6 shrink font-bold">A</span>
-          <span className="flex-1">Venus</span>
+          <span className="flex-1">{questions[questionNumber].options[0]}</span>
           <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
         <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
           <span className="w-6 shrink font-bold">B</span>
-          <span className="flex-1">Mars</span>
+          <span className="flex-1">{questions[questionNumber].options[1]}</span>
           <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
         <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
           <span className="w-6 shrink font-bold">C</span>
-          <span className="flex-1">Earth</span>
+          <span className="flex-1">{questions[questionNumber].options[2]}</span>
           <span className="shrink-0 text-sm font-semibold"></span>
         </button>
 
         <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
           <span className="w-6 shrink font-bold">D</span>
-          <span className="flex-1">Jupiter</span>
+          <span className="flex-1">{questions[questionNumber].options[3]}</span>
           <span className="shrink-0 text-sm font-semibold"></span>
         </button>
       </div>
@@ -51,7 +60,7 @@ function Questions() {
         <button className="bg-(--fg) px-8 py-4 text-xl font-bold text-(--bg) transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8">Next Question</button>
       </div>
 
-      <p className="mt-auto pt-12 text-sm opacity-70">From Science, Dificulty Easy</p>
+      <p className="mt-auto pt-12 text-sm opacity-70">From {questions[questionNumber].category}, Dificulty {questions[questionNumber].dificulty}</p>
     </div>
   )
 }
