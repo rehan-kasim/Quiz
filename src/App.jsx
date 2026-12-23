@@ -1,7 +1,7 @@
 import Landing from './pages/Landing.jsx';
 import Loading from './pages/Loading.jsx';
 import { getQuestions } from './api/api.js';
-import { useState } from 'react';
+import { useState,useEffect } from 'react';
 import Questions from './pages/Questions.jsx';
 
 function App() {
@@ -12,6 +12,20 @@ function App() {
   const [count, setCount] = useState(10);
   const [questions, setQuestions] = useState([]);
   const [score, setScore] = useState(0)
+
+  useEffect(() => {
+    const root = document.documentElement;
+  
+    if (page === 'Landing' || page === 'Loading') {
+      root.style.setProperty('--bg', '#FFD23F');
+      root.style.setProperty('--fg', '#000');
+    }
+  
+    if (page === 'Results') {
+      root.style.setProperty('--bg', '#000');
+      root.style.setProperty('--fg', '#fff');
+    }
+  }, [page]);
 
   function finishQuiz() {
     setScore(finalScore);

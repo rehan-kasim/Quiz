@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState,useEffect } from "react";
 
 function Questions({ questions,onFinish,onQuit }) {
 
@@ -7,6 +7,12 @@ function Questions({ questions,onFinish,onQuit }) {
   const [correctAnswers, setAnswers] = useState(0);
 
   const isLast = questionNumber === questions.length - 1;
+  const colors = ['#8ECAE6', '#7BE0AD', '#FFB3C7', '#FFA94D', '#C8B6FF'];
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--bg', colors[questionNumber % colors.length]);
+    document.documentElement.style.setProperty('--fg', '#000');
+  }, [questionNumber]);
 
   function optionClass(position) {
       let classes = "flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer disabled:cursor-default enabled:hover:bg-(--fg) enabled:hover:text-(--bg) sm:text-2xl";
