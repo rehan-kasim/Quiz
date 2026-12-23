@@ -13,6 +13,10 @@ export async function getQuestions(category, dificulty, count) {
 
   const data = await response.json();
 
+  if (data.response_code !== 0) {
+    throw new Error('Could not get Questions')
+  }
+
   const questions = [];
 
   for (let i = 0; i < data.results.length; i++){
