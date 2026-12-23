@@ -39,8 +39,8 @@ function App() {
       {page === 'Loading' && <Loading></Loading>}
       {page === 'Questions' && <Questions
         questions={questions}
-        quitQuiz={quitQuiz}
-        finishQuiz={finishQuiz}
+        onQuit={quitQuiz}
+        onFinish={finishQuiz}
       ></Questions>}
       {page === 'Results' && (<p>Something</p>)}
     </main>
