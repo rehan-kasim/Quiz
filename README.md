@@ -11,7 +11,7 @@ A Quiz App to test Your Brain So that You Dont Become Dumb
 * VS Code optional
 ### Installing
 * Download the Github Repo As Zip
-* Or do ```git clone https://github.com/rehan-kasim/quiz```
+* Or do ```git clone https://github.com/rehan-kasim/quiz.git```
 * Then go into the folder and do ```npm install```
 ### Executing Program
 * Do ```npm run dev```

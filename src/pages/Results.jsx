@@ -71,6 +71,7 @@ function Results({ score,total,history,onAgain,onNew }) {
           {reviewItems}
         </ol>
       </div>
+      <p className="mt-10 opacity-70 text-md">Star The <a href="https://github.com/rehan-kasim/quiz">Repo</a> If You Like This Quiz.</p>
     </div>
   )
 }
