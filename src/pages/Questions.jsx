@@ -5,6 +5,7 @@ function Questions({ questions,onFinish,onQuit }) {
   const [questionNumber, setNumber] = useState(0);
   const [picked, setPicked] = useState(null);
   const [correctAnswers, setAnswers] = useState(0);
+  const [history, setHistory] = useState([]);
 
   const isLast = questionNumber === questions.length - 1;
   const colors = ['#8ECAE6', '#7BE0AD', '#FFB3C7', '#FFA94D', '#C8B6FF'];
@@ -32,16 +33,24 @@ function Questions({ questions,onFinish,onQuit }) {
   }
 
   function choose(position) {
+    
     if (picked !== null) return;
     setPicked(position);
     if (position === questions[questionNumber].answer) {
       setAnswers(correctAnswers + 1)
     }
+
+    setHistory([...history, {
+      question: questions[questionNumber].question,
+      options: questions[questionNumber].options,
+      answer: questions[questionNumber].answer,
+      picked: position,
+    }]);
   }
 
   function next() {
     if (isLast) {
-      onFinish(correctAnswers);
+      onFinish(correctAnswers, history);;
     } else {
       setNumber(questionNumber + 1);
       setPicked(null)
@@ -71,7 +80,7 @@ function Questions({ questions,onFinish,onQuit }) {
         <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: (questionNumber / questions.length) * 100 + "%"}}></div>
       </div>
 
-      <header className="mb-10 flex items-baseline justify-between gap-4 text-base font-medium sm:md-14">
+      <header className="mb-10 flex items-baseline justify-between gap-4 text-base font-medium sm:mb-14">
         <button className="underline underline-offset-4 hover:no-underline cursor-pointer"
           onClick={() => {
             if (confirm("Do You Want to Quit ?")) {
@@ -81,13 +90,13 @@ function Questions({ questions,onFinish,onQuit }) {
         >Quit</button>
 
         <p className="text-right">
-          <span>Question {questionNumber + 1} of 10</span>
+          <span>Question {questionNumber + 1} of {questions.length}</span>
           <br />
           <span className="opacity-70">{correctAnswers} Correct</span>
         </p>
       </header>
 
-      <h2 className="tracking-tight max-w-[22vw] text-4xl font-extrabold leading-[1.05] sm:max-w-[26ch] sm:text-6xl">
+      <h2 className="tracking-tight max-w-[22ch] text-4xl font-extrabold leading-[1.05] sm:max-w-[26ch] sm:text-6xl">
         {questions[questionNumber].question}
       </h2>
 
@@ -99,19 +108,19 @@ function Questions({ questions,onFinish,onQuit }) {
         </button>
 
         <button className={optionClass(1)} disabled={picked !== null} onClick={() => choose(1)}>
-          <span className="w-6 shrink font-bold">A</span>
+          <span className="w-6 shrink font-bold">B</span>
           <span className={labelClass(1)}>{questions[questionNumber].options[1]}</span>
           <span className="shrink-0 text-sm font-semibold">{tagNext(1)}</span>
         </button>
 
         <button className={optionClass(2)} disabled={picked !== null} onClick={() => choose(2)}>
-          <span className="w-6 shrink font-bold">A</span>
+          <span className="w-6 shrink font-bold">C</span>
           <span className={labelClass(2)}>{questions[questionNumber].options[2]}</span>
           <span className="shrink-0 text-sm font-semibold">{tagNext(2)}</span>
         </button>
 
         <button className={optionClass(3)} disabled={picked !== null} onClick={() => choose(3)}>
-          <span className="w-6 shrink font-bold">A</span>
+          <span className="w-6 shrink font-bold">D</span>
           <span className={labelClass(3)}>{questions[questionNumber].options[3]}</span>
           <span className="shrink-0 text-sm font-semibold">{tagNext(3)}</span>
         </button>

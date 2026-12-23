@@ -3,6 +3,7 @@ import Loading from './pages/Loading.jsx';
 import { getQuestions } from './api/api.js';
 import { useState,useEffect } from 'react';
 import Questions from './pages/Questions.jsx';
+import Results from './pages/Results.jsx'
 
 function App() {
 
@@ -11,7 +12,8 @@ function App() {
   const [dificulty, setDificulty] = useState('');
   const [count, setCount] = useState(10);
   const [questions, setQuestions] = useState([]);
-  const [score, setScore] = useState(0)
+  const [score, setScore] = useState(0);
+  const [history, setHistory] = useState([]);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -27,8 +29,9 @@ function App() {
     }
   }, [page]);
 
-  function finishQuiz() {
+  function finishQuiz(finalScore, finalHistory) {
     setScore(finalScore);
+    setHistory(finalHistory);
     setPage('Results');
   }
 
@@ -56,7 +59,13 @@ function App() {
         onQuit={quitQuiz}
         onFinish={finishQuiz}
       ></Questions>}
-      {page === 'Results' && (<p>Something</p>)}
+      {page === 'Results' && <Results
+        score={score}
+        total={questions.length}
+        history={history}
+        onAgain={startQuiz}
+        onNew={() => setPage('Landing')}>
+      </Results>}
     </main>
   )
 }
