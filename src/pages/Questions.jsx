@@ -17,7 +17,7 @@ function Questions({ questions,onFinish,onQuit }) {
       }
   
       if (picked !== null) {
-        if (position === current.answer) {
+        if (position === questions[questionNumber].answer) {
           classes = classes + " bg-(--fg) text-(--bg)";
         } else if (position !== picked) {
           classes = classes + " opacity-50";
@@ -43,14 +43,14 @@ function Questions({ questions,onFinish,onQuit }) {
     }
   }
 
-  function labelClass() {
+  function labelClass(position) {
     if (picked === position && position !== questions[questionNumber].answer) {
       return "flex-1 line-through";
     }
     return "flex-1";
   }
 
-  function tagNext() {
+  function tagNext(position) {
     if (picked === null) return "";
     if (position === questions[questionNumber].answer) {
       return picked === position ? "Correct" : "Correct Answer";
