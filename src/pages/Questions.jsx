@@ -1,13 +1,13 @@
 import { useState } from "react";
 
-function Questions({ questions }) {
+function Questions({ questions,onFinish,onQuit }) {
 
   console.log(questions);
   const [questionNumber, setNumber] = useState(0);
   const [picked, setPicked] = useState(null);
   const [correctAnswers, setAnswers] = useState(0);
 
-  const isLast = questionNumber === question.length - 1;
+  const isLast = questionNumber === questions.length - 1;
 
   function optionClass(position) {
       let classes = "flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer disabled:cursor-default enabled:hover:bg-(--fg) enabled:hover:text-(--bg) sm:text-2xl";
@@ -24,8 +24,41 @@ function Questions({ questions }) {
         }
       }
       return classes;
+  }
+
+  function choose(position) {
+    if (picked !== null) return;
+    setPicked(position);
+    if (position === questions[questionNumber].answer) {
+      setAnswers(correctAnswers + 1)
     }
-  
+  }
+
+  function next() {
+    if (isLast) {
+      onFinish(correctAnswers);
+    } else {
+      setNumber(questionNumber + 1);
+      setPicked(null)
+    }
+  }
+
+  function labelClass() {
+    if (picked === position && position !== questions[questionNumber].answer) {
+      return "flex-1 line-through";
+    }
+    return "flex-1";
+  }
+
+  function tagNext() {
+    if (picked === null) return "";
+    if (position === questions[questionNumber].answer) {
+      return picked === position ? "Correct" : "Correct Answer";
+    }
+    if (position === picked) return "Your Answer";
+    return "";
+  }
+
   return (
     <div className="flex flex-1 flex-col">
 
