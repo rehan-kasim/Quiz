@@ -63,11 +63,17 @@ function Questions({ questions,onFinish,onQuit }) {
     <div className="flex flex-1 flex-col">
 
       <div className="fixed inset-x-0 top-0 h-2">
-        <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: '10%'}}></div>
+        <div className="h-full bg-(--fg) transition-[width] duration-500" style={{ width: (questionNumber / questions.length) * 100 + "%"}}></div>
       </div>
 
       <header className="mb-10 flex items-baseline justify-between gap-4 text-base font-medium sm:md-14">
-        <button className="underline underline-offset-4 hover:no-underline cursor-pointer">Quit</button>
+        <button className="underline underline-offset-4 hover:no-underline cursor-pointer"
+          onClick={() => {
+            if (confirm("Do You Want to Quit ?")) {
+              onQuit();
+            }
+          }}
+        >Quit</button>
 
         <p className="text-right">
           <span>Question {questionNumber + 1} of 10</span>
@@ -81,37 +87,46 @@ function Questions({ questions,onFinish,onQuit }) {
       </h2>
 
       <div className="mt-10 sm:mt-14">
-        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
+        <button className={optionClass(0)} disabled={picked !== null} onClick={() => choose(0)}>
           <span className="w-6 shrink font-bold">A</span>
-          <span className="flex-1">{questions[questionNumber].options[0]}</span>
-          <span className="shrink-0 text-sm font-semibold"></span>
+          <span className={labelClass(0)}>{questions[questionNumber].options[0]}</span>
+          <span className="shrink-0 text-sm font-semibold">{tagNext(0)}</span>
         </button>
 
-        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
-          <span className="w-6 shrink font-bold">B</span>
-          <span className="flex-1">{questions[questionNumber].options[1]}</span>
-          <span className="shrink-0 text-sm font-semibold"></span>
+        <button className={optionClass(1)} disabled={picked !== null} onClick={() => choose(1)}>
+          <span className="w-6 shrink font-bold">A</span>
+          <span className={labelClass(1)}>{questions[questionNumber].options[1]}</span>
+          <span className="shrink-0 text-sm font-semibold">{tagNext(1)}</span>
         </button>
 
-        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
-          <span className="w-6 shrink font-bold">C</span>
-          <span className="flex-1">{questions[questionNumber].options[2]}</span>
-          <span className="shrink-0 text-sm font-semibold"></span>
+        <button className={optionClass(2)} disabled={picked !== null} onClick={() => choose(2)}>
+          <span className="w-6 shrink font-bold">A</span>
+          <span className={labelClass(2)}>{questions[questionNumber].options[2]}</span>
+          <span className="shrink-0 text-sm font-semibold">{tagNext(2)}</span>
         </button>
 
-        <button className="flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer hover:bg-(--fg) hover:text-(--bg) sm:text-2xl">
-          <span className="w-6 shrink font-bold">D</span>
-          <span className="flex-1">{questions[questionNumber].options[3]}</span>
-          <span className="shrink-0 text-sm font-semibold"></span>
+        <button className={optionClass(3)} disabled={picked !== null} onClick={() => choose(3)}>
+          <span className="w-6 shrink font-bold">A</span>
+          <span className={labelClass(3)}>{questions[questionNumber].options[3]}</span>
+          <span className="shrink-0 text-sm font-semibold">{tagNext(3)}</span>
         </button>
       </div>
 
-      <div className="mt-8 hidden flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="tracking-tight text-3xl font-bold">Correct</p>
-        <button className="bg-(--fg) px-8 py-4 text-xl font-bold text-(--bg) transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8">Next Question</button>
-      </div>
+      {picked !== null && (
+        <div className="mt-8 flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="tracking-tight text-3xl font-bold">
+            {picked === questions[questionNumber].answer ? 'Correct' : 'InCorrect'}
+          </p>
+          <button className="bg-(--fg) px-8 py-4 text-xl font-bold text-(--bg) transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8"
+            onClick={next}>
+            {isLast ? 'See Results' : 'Next Questions'}
+          </button>
+        </div>
+      )}
 
-      <p className="mt-auto pt-12 text-sm opacity-70">From {questions[questionNumber].category}, Dificulty {questions[questionNumber].dificulty}</p>
+      <p className="mt-auto pt-12 text-sm opacity-70">
+        From {questions[questionNumber].category}, Dificulty {questions[questionNumber].dificulty}
+      </p>
     </div>
   )
 }
