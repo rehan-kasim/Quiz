@@ -23,15 +23,15 @@ function Questions({ questions,onFinish,onQuit }) {
       key = key.key.toLowerCase();
 
       if (key === 'a') choose(0);
-        if (key === 'b') choose(1);
-        if (key === 'c') choose(2);
-        if (key === 'd') choose(3);
+      if (key === 'b') choose(1);
+      if (key === 'c') choose(2);
+      if (key === 'd') choose(3);
       
-        if (key === 'enter' && picked !== null) {
-          e.preventDefault();
-          next();
-        }
+      if (key === 'enter' && picked !== null) {
+        e.preventDefault();
+        next();
       }
+    }
         
     document.addEventListener('keydown', handleKey); 
     return () => {
