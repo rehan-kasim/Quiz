@@ -1,23 +1,27 @@
 function Results() {
   return (
     <div>
-      <p>Final Score</p>
+      <p className="text-base font-medium">Final Score</p>
 
-      <p>
+      <p className="display mt-2 flex items-baseline gap-3 text-[34vw] text-[#FFD32F] sm:text-[15rem]">
         <span>7</span>
-        <span>/10</span>
+        <span className="text-[14vw] text-white sm:text-8xl">/10</span>
       </p>
 
-      <h2>A Tough One</h2>
-      <p>0% Correct, Check the Answers Below And Try Again</p>
+      <h2 className="tracking-tight mt-6 text-4xl font-extrabold sm:text-5xl">A Tough One</h2>
+      <p className="mt-2 text-lg opacity-80">0% Correct, Check the Answers Below And Try Again</p>
 
-      <div>
-        <button>Play Again</button>
-        <button>Change Topic</button>
+      <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+        <button className="bg-(--fg) px-8 py-4 text-xl font-bold text-(--bg) transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8">
+          Play Again
+        </button>
+        <button className="border-2 border-current px-8 py-4 text-xl font-bold transition cursor-pointer active:translate-y-px hover:underline hover:underline-offset-8">
+          Change Topic
+        </button>
       </div>
 
       <div>
-        <h3>Your Answers</h3>
+        <h3 className="tracking-tight mt-16 text-2xl font-bold">Your Answers</h3>
         
         <ol className="mt-4">
           <li className="border-t border-white/30 py-5">
