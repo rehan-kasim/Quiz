@@ -2,7 +2,6 @@ import { useState } from "react";
 
 function Questions({ questions,onFinish,onQuit }) {
 
-  console.log(questions);
   const [questionNumber, setNumber] = useState(0);
   const [picked, setPicked] = useState(null);
   const [correctAnswers, setAnswers] = useState(0);
