@@ -1,7 +1,7 @@
-import Landing from './pages/Landing.jsx';
-import Loading from './pages/Loading.jsx';
 import { getQuestions } from './api/api.js';
 import { useState,useEffect } from 'react';
+import Landing from './pages/Landing.jsx';
+import Loading from './pages/Loading.jsx';
 import Questions from './pages/Questions.jsx';
 import Results from './pages/Results.jsx'
 

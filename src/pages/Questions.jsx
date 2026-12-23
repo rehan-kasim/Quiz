@@ -127,7 +127,7 @@ function Questions({ questions,onFinish,onQuit }) {
       </div>
 
       {picked !== null && (
-        <div className="mt-8 flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="tracking-tight text-3xl font-bold">
             {picked === questions[questionNumber].answer ? 'Correct' : 'InCorrect'}
           </p>
