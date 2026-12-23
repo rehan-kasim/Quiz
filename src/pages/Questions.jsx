@@ -15,6 +15,31 @@ function Questions({ questions,onFinish,onQuit }) {
     document.documentElement.style.setProperty('--fg', '#000');
   }, [questionNumber]);
 
+  useEffect(() => {
+    function handleKey(key) {
+
+      if (key.ctrl || key.metaKey || key.altKey) return;
+
+      key = key.key.toLowerCase();
+
+      if (key === 'a') choose(0);
+        if (key === 'b') choose(1);
+        if (key === 'c') choose(2);
+        if (key === 'd') choose(3);
+      
+        if (key === 'enter' && picked !== null) {
+          e.preventDefault();
+          next();
+        }
+      }
+        
+    document.addEventListener('keydown', handleKey); 
+    return () => {
+        document.removeEventListener('keydown', handleKey);
+      };
+    }
+  )
+  
   function optionClass(position) {
       let classes = "flex w-full items-baseline gap-5 border-t-2 border-current px-2 py-5 text-left text-xl font-medium transition-colors cursor-pointer disabled:cursor-default enabled:hover:bg-(--fg) enabled:hover:text-(--bg) sm:text-2xl";
 
